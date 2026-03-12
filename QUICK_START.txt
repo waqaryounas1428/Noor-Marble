@@ -1,0 +1,152 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║           NOOR MARBLE WEBSITE - QUICK START GUIDE            ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+🎉 CONGRATULATIONS! Your website is ready!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📂 WHAT YOU HAVE:
+
+✅ index.html                    - Main website (needs images)
+✅ index-with-placeholders.html  - Demo version (works immediately!)
+✅ css/style.css                 - All styling
+✅ js/script.js                  - All functionality
+✅ README.md                     - Full documentation
+✅ SETUP_GUIDE.md                - Detailed setup instructions
+✅ images/IMAGE_GUIDE.txt        - Image requirements
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 VIEW YOUR WEBSITE NOW (2 OPTIONS):
+
+OPTION 1: With Placeholder Images (Instant Preview)
+   → Double-click: index-with-placeholders.html
+   → This version uses online placeholder images
+   → Works immediately without any setup!
+
+OPTION 2: With Your Own Images
+   → Add images to the images/ folder (see IMAGE_GUIDE.txt)
+   → Double-click: index.html
+   → Your custom website with real images
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📸 ADDING YOUR IMAGES:
+
+1. Open the "images" folder
+2. Read "IMAGE_GUIDE.txt" for requirements
+3. Add these images:
+   • hero-bg.jpg (1920x1080px)
+   • about-marble.jpg (800x600px)
+   • marble-tiles.jpg (600x400px)
+   • marble-slabs.jpg (600x400px)
+   • granite.jpg (600x400px)
+   • custom-design.jpg (600x400px)
+   • gallery-1.jpg to gallery-6.jpg (800x600px each)
+
+4. Once images are added, use index.html instead
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✏️ CUSTOMIZE YOUR WEBSITE:
+
+1. UPDATE CONTACT INFO:
+   Open index.html (or index-with-placeholders.html)
+   Search for:
+   • "0338-2014280" - Your phone numbers
+   • "info@noormarble.com" - Your email
+   • "Marble Industrial Area" - Your address
+
+2. CHANGE COLORS:
+   Open css/style.css
+   Edit lines 10-20 (CSS variables)
+
+3. UPDATE TEXT:
+   Open index.html
+   Edit company description, product details, etc.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 TEST ON MOBILE:
+
+1. Open website in browser
+2. Press F12 (Developer Tools)
+3. Click device icon (or Ctrl+Shift+M)
+4. Test different screen sizes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌐 PUBLISH YOUR WEBSITE:
+
+EASIEST METHOD (Free):
+1. Go to Netlify.com
+2. Sign up for free
+3. Drag and drop your project folder
+4. Get instant live URL!
+
+OTHER OPTIONS:
+• GitHub Pages (Free)
+• Vercel (Free)
+• Your own hosting (Paid)
+
+See SETUP_GUIDE.md for detailed deployment instructions.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 FEATURES INCLUDED:
+
+✅ Fully Responsive Design
+✅ Mobile Navigation Menu
+✅ Smooth Scroll Animations
+✅ Contact Form with Validation
+✅ Image Gallery
+✅ Product Showcase
+✅ Services Section
+✅ Google Maps Integration
+✅ Social Media Links
+✅ Scroll to Top Button
+✅ SEO Optimized
+✅ Modern UI/UX
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 NEED MORE HELP?
+
+→ README.md - Complete documentation
+→ SETUP_GUIDE.md - Step-by-step setup
+→ IMAGE_GUIDE.txt - Image requirements
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 CONTACT INFORMATION IN WEBSITE:
+
+Phone: 0338-2014280
+Phone: 0344-0559044
+Email: info@noormarble.com
+Email: sales@noormarble.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 NEXT STEPS:
+
+1. ✅ Open index-with-placeholders.html to see demo
+2. ⬜ Add your images to images/ folder
+3. ⬜ Update contact information
+4. ⬜ Customize colors and text
+5. ⬜ Test on mobile devices
+6. ⬜ Deploy to hosting
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 TIP: Start with index-with-placeholders.html to see how 
+        everything works, then switch to index.html when you 
+        have your own images ready!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 Your professional marble factory website is ready to launch!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

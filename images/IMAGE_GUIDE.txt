@@ -1,0 +1,121 @@
+NOOR MARBLE - IMAGE REQUIREMENTS GUIDE
+======================================
+
+This folder should contain all images for the Noor Marble website.
+
+REQUIRED IMAGES:
+================
+
+1. HERO SECTION
+   - Filename: hero-bg.jpg
+   - Recommended Size: 1920x1080px (Full HD)
+   - Description: High-quality image of marble factory, marble texture, or elegant marble installation
+   - Tips: Use a professional, high-resolution image that represents luxury and quality
+
+2. ABOUT SECTION
+   - Filename: about-marble.jpg
+   - Recommended Size: 800x600px
+   - Description: Factory interior, marble workshop, or team at work
+   - Tips: Show modern machinery or skilled craftsmen working
+
+3. PRODUCT IMAGES
+   a) Filename: marble-tiles.jpg
+      Size: 600x400px
+      Description: Various marble tiles display
+   
+   b) Filename: marble-slabs.jpg
+      Size: 600x400px
+      Description: Large marble slabs
+   
+   c) Filename: granite.jpg
+      Size: 600x400px
+      Description: Granite products in different colors
+   
+   d) Filename: custom-design.jpg
+      Size: 600x400px
+      Description: Custom marble designs or installations
+
+4. GALLERY IMAGES
+   - Filenames: gallery-1.jpg through gallery-6.jpg
+   - Recommended Size: 800x600px each
+   - Description: Completed projects, installations, or product showcases
+   - Tips: Use diverse images showing different applications and marble types
+
+IMAGE SOURCES:
+==============
+
+If you don't have professional photos yet, you can use:
+
+1. FREE STOCK PHOTO WEBSITES:
+   - Unsplash.com (search: marble, granite, stone, factory)
+   - Pexels.com (search: marble texture, stone, industrial)
+   - Pixabay.com (search: marble, granite, stone work)
+
+2. PLACEHOLDER SERVICES (for development):
+   - https://placeholder.com/
+   - https://via.placeholder.com/
+   - https://picsum.photos/
+
+3. RECOMMENDED SEARCH TERMS:
+   - "marble texture"
+   - "marble factory"
+   - "granite countertop"
+   - "marble tiles"
+   - "stone workshop"
+   - "marble installation"
+   - "luxury marble"
+
+IMAGE OPTIMIZATION TIPS:
+========================
+
+1. Compress images before uploading (use TinyPNG.com or similar)
+2. Use JPG format for photos
+3. Maintain aspect ratios mentioned above
+4. Ensure images are high quality but optimized for web
+5. Use descriptive filenames
+6. Consider using WebP format for better compression (optional)
+
+TEMPORARY PLACEHOLDERS:
+=======================
+
+Until you have actual images, you can use these placeholder URLs in your HTML:
+
+Hero Background:
+https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=1920&h=1080&fit=crop
+
+About Image:
+https://images.unsplash.com/photo-1590642916589-592bca10dfbf?w=800&h=600&fit=crop
+
+Marble Tiles:
+https://images.unsplash.com/photo-1564053489984-317bbd824340?w=600&h=400&fit=crop
+
+Marble Slabs:
+https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=600&h=400&fit=crop
+
+Granite:
+https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&h=400&fit=crop
+
+Custom Design:
+https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&h=400&fit=crop
+
+Gallery Images (use various marble/stone images):
+https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=800&h=600&fit=crop
+https://images.unsplash.com/photo-1564053489984-317bbd824340?w=800&h=600&fit=crop
+https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&h=600&fit=crop
+https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&h=600&fit=crop
+https://images.unsplash.com/photo-1590642916589-592bca10dfbf?w=800&h=600&fit=crop
+https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800&h=600&fit=crop
+
+NOTE: Replace placeholder URLs with your actual images before going live!
+
+PROFESSIONAL PHOTOGRAPHY TIPS:
+===============================
+
+For best results, consider hiring a professional photographer to capture:
+- Your actual factory and machinery
+- Your marble products and inventory
+- Completed installation projects
+- Your team at work
+- Close-up shots of marble textures and patterns
+
+This will make your website more authentic and trustworthy to potential customers.
