@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Noor Marble - Premium marble factory offering tiles, slabs, granite, and custom designs with expert cutting, polishing, and export services.">
+    <meta name="description" content="Noor Marble - Premium marble factory offering tiles, slabs, granite, and custom designs.">
     <meta name="keywords" content="marble, granite, tiles, slabs, marble factory, custom marble, marble export">
-    
-    <!-- Content Security Policy -->
     <meta http-equiv="Content-Security-Policy" content="
         default-src 'self';
         script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://maps.googleapis.com https://www.google.com;
@@ -16,23 +14,33 @@
         frame-src https://www.google.com;
         connect-src 'self' https://maps.googleapis.com;
     ">
-    
     <title>Noor Marble - Premium Marble Factory</title>
-    
-    <!-- Font Awesome for Icons - Updated to latest version -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    
-    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+          integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+          crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components/navbar.css">
+    <link rel="stylesheet" href="css/components/hero.css">
+    <link rel="stylesheet" href="css/components/about.css">
+    <link rel="stylesheet" href="css/components/products.css">
+    <link rel="stylesheet" href="css/components/gallery.css">
+    <link rel="stylesheet" href="css/components/services.css">
+    <link rel="stylesheet" href="css/components/statistics.css">
+    <link rel="stylesheet" href="css/components/process.css">
+    <link rel="stylesheet" href="css/components/testimonials.css">
+    <link rel="stylesheet" href="css/components/faq.css">
+    <link rel="stylesheet" href="css/components/cta.css">
+    <link rel="stylesheet" href="css/components/why-choose.css">
+    <link rel="stylesheet" href="css/components/contact.css">
+    <link rel="stylesheet" href="css/components/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-    
-    <!-- Navigation Bar -->
+
+    <!-- ===================== NAVBAR ===================== -->
     <nav class="navbar" id="navbar">
         <div class="container">
             <div class="nav-wrapper">
@@ -40,26 +48,24 @@
                     <i class="fas fa-gem"></i>
                     <span>Noor Marble</span>
                 </div>
-                
                 <ul class="nav-menu" id="navMenu">
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#products" class="nav-link">Products</a></li>
-                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#process" class="nav-link">Process</a></li>
+                    <li><a href="#home"         class="nav-link active">Home</a></li>
+                    <li><a href="#about"        class="nav-link">About</a></li>
+                    <li><a href="#products"     class="nav-link">Products</a></li>
+                    <li><a href="#gallery"      class="nav-link">Gallery</a></li>
+                    <li><a href="#services"     class="nav-link">Services</a></li>
+                    <li><a href="#process"      class="nav-link">Process</a></li>
                     <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#contact"      class="nav-link">Contact</a></li>
                 </ul>
-                
                 <div class="hamburger" id="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+                    <span></span><span></span><span></span>
                 </div>
             </div>
         </div>
-    </nav>        
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
     <section class="hero" id="home">
         <div class="hero-overlay"></div>
         <div class="hero-content">
@@ -68,15 +74,13 @@
             <p class="hero-subtitle">Premium Quality Marble & Granite for Your Dream Spaces</p>
             <div class="hero-buttons">
                 <a href="#products" class="btn btn-primary">View Products</a>
-                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                <a href="#contact"  class="btn btn-secondary">Contact Us</a>
             </div>
         </div>
-        <div class="scroll-indicator">
-            <i class="fas fa-chevron-down"></i>
-        </div>
+        <div class="scroll-indicator"><i class="fas fa-chevron-down"></i></div>
     </section>
 
-    <!-- About Section -->
+    <!-- ===================== ABOUT ===================== -->
     <section class="about" id="about">
         <div class="container">
             <div class="section-header">
@@ -84,7 +88,6 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Excellence in Every Stone</p>
             </div>
-            
             <div class="about-content">
                 <div class="about-image">
                     <img src="./image/nd.jpg" alt="Noor Marble Factory">
@@ -93,37 +96,22 @@
                         <span class="badge-text">Years Experience</span>
                     </div>
                 </div>
-                
                 <div class="about-text">
                     <h3>Your Trusted Partner in Premium Marble</h3>
                     <p>At Noor Marble, we take pride in being one of the leading marble manufacturers and suppliers in the region. With over 15 years of experience in the industry, we have built a reputation for delivering exceptional quality and unmatched craftsmanship.</p>
-                    
                     <p>Our state-of-the-art facility is equipped with modern machinery and operated by skilled artisans who understand the art of transforming raw stone into magnificent pieces. We source the finest marble and granite from around the world to ensure that every project we undertake reflects luxury and durability.</p>
-                    
                     <div class="about-features">
-                        <div class="feature-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Premium Quality Materials</span>
-                        </div>
-                        <div class="feature-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Expert Craftsmanship</span>
-                        </div>
-                        <div class="feature-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Timely Delivery</span>
-                        </div>
-                        <div class="feature-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Competitive Pricing</span>
-                        </div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><span>Premium Quality Materials</span></div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><span>Expert Craftsmanship</span></div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><span>Timely Delivery</span></div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><span>Competitive Pricing</span></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Products Section -->
+    <!-- ===================== PRODUCTS ===================== -->
     <section class="products" id="products">
         <div class="container">
             <div class="section-header">
@@ -131,15 +119,11 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Discover Our Premium Collection</p>
             </div>
-            
             <div class="products-grid">
-                <!-- Product Card 1 -->
                 <div class="product-card">
                     <div class="product-image">
                         <img src="./image/download (1).jpg" alt="Marble Tiles">
-                        <div class="product-overlay">
-                            <a href="#contact" class="btn btn-small">Inquire Now</a>
-                        </div>
+                        <div class="product-overlay"><a href="#contact" class="btn btn-small">Inquire Now</a></div>
                     </div>
                     <div class="product-info">
                         <h3>Marble Tiles</h3>
@@ -151,14 +135,10 @@
                         </ul>
                     </div>
                 </div>
-                
-                <!-- Product Card 2 -->
                 <div class="product-card">
                     <div class="product-image">
                         <img src="./image/download (2).jpg" alt="Marble Slabs">
-                        <div class="product-overlay">
-                            <a href="#contact" class="btn btn-small">Inquire Now</a>
-                        </div>
+                        <div class="product-overlay"><a href="#contact" class="btn btn-small">Inquire Now</a></div>
                     </div>
                     <div class="product-info">
                         <h3>Marble Slabs</h3>
@@ -170,14 +150,10 @@
                         </ul>
                     </div>
                 </div>
-                
-                <!-- Product Card 3 -->
                 <div class="product-card">
                     <div class="product-image">
                         <img src="./image/download (3).jpg" alt="Granite">
-                        <div class="product-overlay">
-                            <a href="#contact" class="btn btn-small">Inquire Now</a>
-                        </div>
+                        <div class="product-overlay"><a href="#contact" class="btn btn-small">Inquire Now</a></div>
                     </div>
                     <div class="product-info">
                         <h3>Granite</h3>
@@ -189,14 +165,10 @@
                         </ul>
                     </div>
                 </div>
-                
-                <!-- Product Card 4 -->
-                <div class="product-card">
+                <!-- <div class="product-card">
                     <div class="product-image">
                         <img src="./image/download.jpg" alt="Custom Design">
-                        <div class="product-overlay">
-                            <a href="#contact" class="btn btn-small">Inquire Now</a>
-                        </div>
+                        <div class="product-overlay"><a href="#contact" class="btn btn-small">Inquire Now</a></div>
                     </div>
                     <div class="product-info">
                         <h3>Custom Design</h3>
@@ -207,12 +179,12 @@
                             <li><i class="fas fa-star"></i> Unique pieces</li>
                         </ul>
                     </div>
-                </div>
+                </div> -->
             </div>
         </div>
     </section>
 
-    <!-- Gallery Section -->
+    <!-- ===================== GALLERY ===================== -->
     <section class="gallery" id="gallery">
         <div class="container">
             <div class="section-header">
@@ -220,49 +192,18 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Showcasing Our Finest Work</p>
             </div>
-            
             <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="./image/images (1).jpg" alt="Marble Project 1">
-                    <div class="gallery-overlay">
-                        <!-- <i class="fas fa-search-plus"></i> -->
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="./image/images (2).jpg" alt="Marble Project 2">
-                    <div class="gallery-overlay">
-                        <!-- <i class="fas fa-search-plus"></i> -->
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="./image/images (3).jpg" alt="Marble Project 3">
-                    <div class="gallery-overlay">
-                        <!-- <i class="fas fa-search-plus"></i> -->
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="./image/images (4).jpg" alt="Marble Project 4">
-                    <div class="gallery-overlay">
-                        <!-- <i class="fas fa-search-plus"></i> -->
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="./image/images (5).jpg" alt="Marble Project 5">
-                    <div class="gallery-overlay">
-                        <!-- <i class="fas fa-search-plus"></i> -->
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="./image/images.jpg" alt="Marble Project 6">
-                    <div class="gallery-overlay">
-                        <!-- <i class="fas fa-search-plus"></i> -->
-                    </div>
-                </div>
+                <div class="gallery-item"><img src="./image/images (1).jpg" alt="Marble Project 1"><div class="gallery-overlay"></div></div>
+                <div class="gallery-item"><img src="./image/images (2).jpg" alt="Marble Project 2"><div class="gallery-overlay"></div></div>
+                <div class="gallery-item"><img src="./image/images (3).jpg" alt="Marble Project 3"><div class="gallery-overlay"></div></div>
+                <div class="gallery-item"><img src="./image/images (4).jpg" alt="Marble Project 4"><div class="gallery-overlay"></div></div>
+                <div class="gallery-item"><img src="./image/images (5).jpg" alt="Marble Project 5"><div class="gallery-overlay"></div></div>
+                <div class="gallery-item"><img src="./image/images.jpg"    alt="Marble Project 6"><div class="gallery-overlay"></div></div>
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- ===================== SERVICES ===================== -->
     <section class="services" id="services">
         <div class="container">
             <div class="section-header">
@@ -270,36 +211,24 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Comprehensive Marble Solutions</p>
             </div>
-            
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-cut"></i>
-                    </div>
+                    <div class="service-icon"><i class="fas fa-cut"></i></div>
                     <h3>Precision Cutting</h3>
                     <p>Advanced cutting technology ensures precise dimensions and clean edges for all marble and granite pieces.</p>
                 </div>
-                
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-gem"></i>
-                    </div>
+                    <div class="service-icon"><i class="fas fa-gem"></i></div>
                     <h3>Professional Polishing</h3>
                     <p>Expert polishing services that bring out the natural beauty and shine of your marble surfaces.</p>
                 </div>
-                
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-pencil-ruler"></i>
-                    </div>
+                    <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
                     <h3>Custom Orders</h3>
                     <p>Tailored solutions for unique projects with personalized designs and specifications.</p>
                 </div>
-                
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-shipping-fast"></i>
-                    </div>
+                    <div class="service-icon"><i class="fas fa-shipping-fast"></i></div>
                     <h3>Export Services</h3>
                     <p>International shipping and export services with secure packaging and timely delivery worldwide.</p>
                 </div>
@@ -307,7 +236,7 @@
         </div>
     </section>
 
-    <!-- Statistics Section -->
+    <!-- ===================== STATISTICS ===================== -->
     <section class="statistics" id="statistics">
         <div class="container">
             <div class="section-header">
@@ -315,36 +244,24 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Numbers That Speak for Themselves</p>
             </div>
-            
             <div class="stats-grid">
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-trophy"></i>
-                    </div>
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
                     <span class="stat-number" data-target="15">0</span>
                     <span class="stat-label">Years Experience</span>
                 </div>
-                
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-project-diagram"></i>
-                    </div>
+                    <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
                     <span class="stat-number" data-target="500">0</span>
                     <span class="stat-label">Projects Completed</span>
                 </div>
-                
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
                     <span class="stat-number" data-target="350">0</span>
                     <span class="stat-label">Happy Clients</span>
                 </div>
-                
                 <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-globe"></i>
-                    </div>
+                    <div class="stat-icon"><i class="fas fa-globe"></i></div>
                     <span class="stat-number" data-target="25">0</span>
                     <span class="stat-label">Countries Served</span>
                 </div>
@@ -352,7 +269,7 @@
         </div>
     </section>
 
-    <!-- Process Section -->
+    <!-- ===================== PROCESS ===================== -->
     <section class="process" id="process">
         <div class="container">
             <div class="section-header">
@@ -360,68 +277,50 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">How We Bring Your Vision to Life</p>
             </div>
-            
             <div class="process-timeline">
                 <div class="process-step">
                     <div class="process-content">
-                        <div class="process-icon">
-                            <i class="fas fa-comments"></i>
-                        </div>
+                        <div class="process-icon"><i class="fas fa-comments"></i></div>
                         <h3>Consultation</h3>
                         <p>We begin with understanding your requirements, preferences, and budget. Our experts provide professional guidance on material selection and design options.</p>
                     </div>
                     <div class="process-number">1</div>
                 </div>
-                
                 <div class="process-step">
                     <div class="process-content">
-                        <div class="process-icon">
-                            <i class="fas fa-drafting-compass"></i>
-                        </div>
+                        <div class="process-icon"><i class="fas fa-drafting-compass"></i></div>
                         <h3>Design & Planning</h3>
                         <p>Our design team creates detailed plans and 3D visualizations to help you see exactly how your marble will look in your space.</p>
                     </div>
                     <div class="process-number">2</div>
                 </div>
-                
                 <div class="process-step">
                     <div class="process-content">
-                        <div class="process-icon">
-                            <i class="fas fa-gem"></i>
-                        </div>
+                        <div class="process-icon"><i class="fas fa-gem"></i></div>
                         <h3>Material Selection</h3>
                         <p>Choose from our extensive collection of premium marble and granite. We source the finest materials from around the world.</p>
                     </div>
                     <div class="process-number">3</div>
                 </div>
-                
                 <div class="process-step">
                     <div class="process-content">
-                        <div class="process-icon">
-                            <i class="fas fa-cogs"></i>
-                        </div>
+                        <div class="process-icon"><i class="fas fa-cogs"></i></div>
                         <h3>Fabrication</h3>
                         <p>Using state-of-the-art machinery, our skilled craftsmen precisely cut, shape, and polish your marble to perfection.</p>
                     </div>
                     <div class="process-number">4</div>
                 </div>
-                
                 <div class="process-step">
                     <div class="process-content">
-                        <div class="process-icon">
-                            <i class="fas fa-check-circle"></i>
-                        </div>
+                        <div class="process-icon"><i class="fas fa-check-circle"></i></div>
                         <h3>Quality Check</h3>
                         <p>Every piece undergoes rigorous quality inspection to ensure it meets our high standards and your expectations.</p>
                     </div>
                     <div class="process-number">5</div>
                 </div>
-                
                 <div class="process-step">
                     <div class="process-content">
-                        <div class="process-icon">
-                            <i class="fas fa-shipping-fast"></i>
-                        </div>
+                        <div class="process-icon"><i class="fas fa-shipping-fast"></i></div>
                         <h3>Delivery & Installation</h3>
                         <p>We carefully package and deliver your marble, with professional installation services available to ensure perfect results.</p>
                     </div>
@@ -431,7 +330,7 @@
         </div>
     </section>
 
-    <!-- Testimonials Section -->
+    <!-- ===================== TESTIMONIALS ===================== -->
     <section class="testimonials" id="testimonials">
         <div class="container">
             <div class="section-header">
@@ -439,64 +338,37 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Real Experiences from Real Customers</p>
             </div>
-            
             <div class="testimonials-grid">
                 <div class="testimonial-card">
-                    <p class="testimonial-text">
-                        "Noor Marble transformed our home with their exquisite marble flooring. The quality is outstanding and the installation was flawless. Highly recommended for anyone looking for premium marble work!"
-                    </p>
+                    <p class="testimonial-text">"Noor Marble transformed our home with their exquisite marble flooring. The quality is outstanding and the installation was flawless. Highly recommended!"</p>
                     <div class="testimonial-author">
                         <div class="author-avatar">AK</div>
                         <div class="author-info">
                             <h4>Ahmed Khan</h4>
                             <p>Homeowner, Lahore</p>
-                            <div class="rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
+                            <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
                         </div>
                     </div>
                 </div>
-                
                 <div class="testimonial-card">
-                    <p class="testimonial-text">
-                        "We've been working with Noor Marble for our construction projects for years. Their professionalism, quality, and timely delivery make them our go-to marble supplier."
-                    </p>
+                    <p class="testimonial-text">"We've been working with Noor Marble for our construction projects for years. Their professionalism, quality, and timely delivery make them our go-to marble supplier."</p>
                     <div class="testimonial-author">
                         <div class="author-avatar">SH</div>
                         <div class="author-info">
                             <h4>Sarah Hassan</h4>
                             <p>Interior Designer</p>
-                            <div class="rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
+                            <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
                         </div>
                     </div>
                 </div>
-                
                 <div class="testimonial-card">
-                    <p class="testimonial-text">
-                        "Exceptional service and beautiful marble! The team at Noor Marble helped us choose the perfect granite for our kitchen countertops. The result exceeded our expectations."
-                    </p>
+                    <p class="testimonial-text">"Exceptional service and beautiful marble! The team helped us choose the perfect granite for our kitchen countertops. The result exceeded our expectations."</p>
                     <div class="testimonial-author">
                         <div class="author-avatar">MA</div>
                         <div class="author-info">
                             <h4>Muhammad Ali</h4>
                             <p>Restaurant Owner</p>
-                            <div class="rating">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
+                            <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
                         </div>
                     </div>
                 </div>
@@ -504,7 +376,7 @@
         </div>
     </section>
 
-    <!-- FAQ Section -->
+    <!-- ===================== FAQ ===================== -->
     <section class="faq" id="faq">
         <div class="container">
             <div class="section-header">
@@ -512,110 +384,50 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Everything You Need to Know</p>
             </div>
-            
             <div class="faq-container">
                 <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>What types of marble do you offer?</h3>
-                        <div class="faq-icon">
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-content">
-                            We offer a wide variety of marble including Italian marble, Turkish marble, Pakistani marble, and more. Our collection includes white marble, black marble, beige marble, and various colored options. We also provide granite in multiple colors and patterns.
-                        </div>
-                    </div>
+                    <div class="faq-question"><h3>What types of marble do you offer?</h3><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-content">We offer Italian, Turkish, Pakistani marble and more — white, black, beige, and various colored options. We also provide granite in multiple colors and patterns.</div></div>
                 </div>
-                
                 <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>Do you provide installation services?</h3>
-                        <div class="faq-icon">
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-content">
-                            Yes, we provide professional installation services with experienced craftsmen. Our team ensures precise installation with attention to detail, ensuring your marble looks perfect and lasts for years.
-                        </div>
-                    </div>
+                    <div class="faq-question"><h3>Do you provide installation services?</h3><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-content">Yes, we provide professional installation services with experienced craftsmen ensuring precise, long-lasting results.</div></div>
                 </div>
-                
                 <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>How long does the fabrication process take?</h3>
-                        <div class="faq-icon">
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-content">
-                            The fabrication time depends on the complexity and size of your order. Typically, standard orders take 7-14 days. Custom designs may require additional time. We always provide a clear timeline during consultation.
-                        </div>
-                    </div>
+                    <div class="faq-question"><h3>How long does the fabrication process take?</h3><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-content">Standard orders take 7–14 days. Custom designs may require additional time. We always provide a clear timeline during consultation.</div></div>
                 </div>
-                
                 <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>Do you ship internationally?</h3>
-                        <div class="faq-icon">
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-content">
-                            Yes, we offer international shipping and export services to over 25 countries. We ensure secure packaging and handle all export documentation. Contact us for shipping quotes and delivery timelines.
-                        </div>
-                    </div>
+                    <div class="faq-question"><h3>Do you ship internationally?</h3><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-content">Yes, we export to over 25 countries with secure packaging and full documentation. Contact us for shipping quotes.</div></div>
                 </div>
-                
                 <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>What is your warranty policy?</h3>
-                        <div class="faq-icon">
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-content">
-                            We stand behind the quality of our work. All our marble products come with a quality guarantee. We offer warranty coverage for manufacturing defects and installation issues. Specific warranty terms are provided with each order.
-                        </div>
-                    </div>
+                    <div class="faq-question"><h3>What is your warranty policy?</h3><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-content">All products come with a quality guarantee covering manufacturing defects and installation issues. Specific terms are provided with each order.</div></div>
                 </div>
-                
                 <div class="faq-item">
-                    <div class="faq-question">
-                        <h3>Can I visit your showroom to see samples?</h3>
-                        <div class="faq-icon">
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-content">
-                            Absolutely! We encourage customers to visit our showroom to see and feel the quality of our marble firsthand. Our experts are available to guide you through our collection and help you make the best choice for your project.
-                        </div>
-                    </div>
+                    <div class="faq-question"><h3>Can I visit your showroom to see samples?</h3><div class="faq-icon"><i class="fas fa-chevron-down"></i></div></div>
+                    <div class="faq-answer"><div class="faq-answer-content">Absolutely! We encourage visits to our showroom. Our experts are available to guide you through our collection and help you choose the best option for your project.</div></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
+    <!-- ===================== CTA ===================== -->
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
                 <h2>Ready to Transform Your Space?</h2>
                 <p>Let's bring your vision to life with our premium marble and granite solutions. Contact us today for a free consultation!</p>
                 <div class="cta-buttons">
-                    <a href="#contact" class="btn btn-white">Get Free Quote</a>
+                    <a href="#contact"        class="btn btn-white">Get Free Quote</a>
                     <a href="tel:03339946999" class="btn btn-secondary">Call Now</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us Section -->
+    <!-- ===================== WHY CHOOSE US ===================== -->
     <section class="why-choose">
         <div class="container">
             <div class="section-header">
@@ -623,44 +435,16 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Your Success is Our Priority</p>
             </div>
-            
             <div class="why-grid">
-                <div class="why-card">
-                    <div class="why-icon">
-                        <i class="fas fa-award"></i>
-                    </div>
-                    <h3>Quality Assurance</h3>
-                    <p>Every piece undergoes rigorous quality checks to ensure it meets our high standards and your expectations.</p>
-                </div>
-                
-                <div class="why-card">
-                    <div class="why-icon">
-                        <i class="fas fa-cogs"></i>
-                    </div>
-                    <h3>Modern Machinery</h3>
-                    <p>State-of-the-art equipment and technology for precision cutting, polishing, and finishing.</p>
-                </div>
-                
-                <div class="why-card">
-                    <div class="why-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3>Skilled Workers</h3>
-                    <p>Experienced craftsmen with years of expertise in marble processing and installation.</p>
-                </div>
-                
-                <div class="why-card">
-                    <div class="why-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3>Customer Satisfaction</h3>
-                    <p>Dedicated support team ensuring your complete satisfaction from inquiry to installation.</p>
-                </div>
+                <div class="why-card"><div class="why-icon"><i class="fas fa-award"></i></div><h3>Quality Assurance</h3><p>Every piece undergoes rigorous quality checks to ensure it meets our high standards and your expectations.</p></div>
+                <div class="why-card"><div class="why-icon"><i class="fas fa-cogs"></i></div><h3>Modern Machinery</h3><p>State-of-the-art equipment and technology for precision cutting, polishing, and finishing.</p></div>
+                <div class="why-card"><div class="why-icon"><i class="fas fa-users"></i></div><h3>Skilled Workers</h3><p>Experienced craftsmen with years of expertise in marble processing and installation.</p></div>
+                <div class="why-card"><div class="why-icon"><i class="fas fa-handshake"></i></div><h3>Customer Satisfaction</h3><p>Dedicated support team ensuring your complete satisfaction from inquiry to installation.</p></div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- ===================== CONTACT ===================== -->
     <section class="contact" id="contact">
         <div class="container">
             <div class="section-header">
@@ -668,47 +452,24 @@
                 <div class="title-underline"></div>
                 <p class="section-subtitle">Get in Touch with Our Team</p>
             </div>
-            
             <div class="contact-wrapper">
                 <div class="contact-info">
                     <h3>Reach Out to Us</h3>
                     <p>Have questions about our products or services? We're here to help. Contact us today!</p>
-                    
                     <div class="contact-details">
                         <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Phone</h4>
-                                <p>0333-9946999</p>
-                                <p>0344-0559044</p>
-                            </div>
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-text"><h4>Phone</h4><p>0333-9946999</p><p>0344-0559044</p></div>
                         </div>
-                        
                         <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Email</h4>
-                                <p>info@noormarble.com</p>
-                            </div>
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text"><h4>Email</h4><p>info@noormarble.com</p></div>
                         </div>
-                        
                         <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Location</h4>
-                                <p>Noor Marble and Granite Factory</p>
-                                <p>J422+V6V, Jhang Road, Bhakkar</p>
-                                <p>Punjab, Pakistan</p>
-                            </div>
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-text"><h4>Location</h4><p>Noor Marble and Granite Factory</p><p>J422+V6V, Jhang Road, Bhakkar</p><p>Punjab, Pakistan</p></div>
                         </div>
                     </div>
-                    
                     <div class="social-links">
                         <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
@@ -716,48 +477,24 @@
                         <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
-                
                 <div class="contact-form-wrapper">
                     <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
-                        </div>
-                        
-                        <div class="form-group">
-                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
-                        </div>
-                        
+                        <div class="form-group"><input type="text"  id="name"    name="name"    placeholder="Your Name"  required></div>
+                        <div class="form-group"><input type="email" id="email"   name="email"   placeholder="Your Email" required></div>
+                        <div class="form-group"><input type="tel"   id="phone"   name="phone"   placeholder="Your Phone"></div>
+                        <div class="form-group"><input type="text"  id="subject" name="subject" placeholder="Subject"    required></div>
+                        <div class="form-group"><textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea></div>
                         <button type="submit" class="btn btn-primary btn-full">Send Message</button>
                     </form>
                 </div>
             </div>
-            
-            <!-- Map -->
             <div class="map-container">
                 <div class="map-header">
                     <h3><i class="fas fa-map-marked-alt"></i> Visit Our Factory</h3>
                     <p>Noor Marble and Granite Factory, J422+V6V, Jhang Road, Bhakkar, Pakistan</p>
                 </div>
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.176!2d71.0507!3d31.6522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDM5JzA4LjAiTiA3McKwMDMnMDIuNSJF!5e0!3m2!1sen!2s!4v1234567890"
-                    width="100%" 
-                    height="450" 
-                    style="border:0;" 
-                    allowfullscreen="" 
-                    loading="lazy">
-                </iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.176!2d71.0507!3d31.6522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDM5JzA4LjAiTiA3McKwMDMnMDIuNSJF!5e0!3m2!1sen!2s!4v1234567890"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                 <div class="map-footer">
                     <a href="https://www.google.com/maps/dir//J422+V6V,+Jhang+Rd,+Bhakkar,+Pakistan" target="_blank" class="btn btn-primary">
                         <i class="fas fa-directions"></i> Get Directions
@@ -767,18 +504,14 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- ===================== FOOTER ===================== -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <div class="footer-logo">
-                        <i class="fas fa-gem"></i>
-                        <span>Noor Marble</span>
-                    </div>
+                    <div class="footer-logo"><i class="fas fa-gem"></i><span>Noor Marble</span></div>
                     <p>Crafting elegance in stone with premium quality marble and granite for over 15 years.</p>
                 </div>
-                
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
@@ -788,40 +521,36 @@
                         <li><a href="#services">Services</a></li>
                     </ul>
                 </div>
-                
                 <div class="footer-section">
                     <h4>Products</h4>
                     <ul>
                         <li><a href="#products">Marble Tiles</a></li>
-                        <li><a href="#products">Marble Slabs</a></li>
-                        <li><a href="#products">Granite</a></li>
-                        <li><a href="#products">Custom Design</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-section">
-                    <h4>Contact Info</h4>
-                    <ul>
-                        <li><i class="fas fa-phone"></i> 0333-9946999</li>
-                        <li><i class="fas fa-phone"></i> 0344-0559044</li>
-                        <li><i class="fas fa-envelope"></i> info@noormarble.com</li>
+   le) -->
+    <script type="module" src="js/script.js"></script>
+
+</body>
+</html>
+nfo@noormarble.com</li>
                         <li><i class="fas fa-map-marker-alt"></i> J422+V6V, Jhang Rd, Bhakkar</li>
                     </ul>
                 </div>
             </div>
-            
             <div class="footer-bottom">
                 <p>&copy; 2024 Noor Marble. All Rights Reserved. | Designed with Excellence</p>
             </div>
         </div>
     </footer>
 
-    <!-- Scroll to Top Button -->
-    <button class="scroll-top" id="scrollTop">
-        <i class="fas fa-arrow-up"></i>
-    </button>
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
 
-    <!-- JavaScript -->
-    <script src="js/script.js"></script>
-</body>
-</html>
+    <!-- JavaScript (ES modu                        <li><i class="fas fa-envelope"></i> i                     <li><a href="#products">Marble Slabs</a></li>
+                        <li><a href="#products">Granite</a></li>
+                        <li><a href="#products">Custom Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 0333-9946999</li>
+                        <li><i class="fas fa-phone"></i> 0344-0559044</li>

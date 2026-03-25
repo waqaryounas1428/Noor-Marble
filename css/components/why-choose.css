@@ -1,0 +1,45 @@
+/* ===================================
+   WHY CHOOSE US SECTION COMPONENT
+   =================================== */
+.why-choose {
+    padding: var(--section-padding);
+    background: var(--gradient-primary);
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+.why-choose::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="none"/><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.03)"/></svg>');
+    opacity: 0.5;
+}
+.why-choose .section-title { color: var(--white); }
+.why-choose .title-underline { background: var(--secondary-color); }
+.why-choose .section-subtitle { color: var(--grey-light); }
+.why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+.why-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: center;
+    transition: var(--transition-smooth);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.why-card:hover { background: rgba(255, 255, 255, 0.15); transform: translateY(-5px); }
+.why-icon {
+    width: 70px; height: 70px;
+    margin: 0 auto 20px;
+    background: var(--gradient-secondary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 20px rgba(245, 158, 11, 0.4);
+}
+.why-icon i { font-size: 1.8rem; color: var(--white); }
+.why-card h3 { font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 15px; }
+.why-card p { line-height: 1.6; opacity: 0.9; }

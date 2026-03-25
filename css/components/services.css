@@ -1,0 +1,34 @@
+/* ===================================
+   SERVICES SECTION COMPONENT
+   =================================== */
+.services { padding: var(--section-padding); background: var(--white); }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+.service-card {
+    background: var(--light-color);
+    padding: 40px 30px;
+    border-radius: 10px;
+    text-align: center;
+    transition: var(--transition-smooth);
+    border: 2px solid transparent;
+}
+.service-card:hover {
+    background: var(--white);
+    border-color: var(--accent-color);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-colored);
+}
+.service-icon {
+    width: 80px; height: 80px;
+    margin: 0 auto 25px;
+    background: var(--gradient-accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition-smooth);
+    box-shadow: 0 5px 20px rgba(6, 182, 212, 0.3);
+}
+.service-card:hover .service-icon { transform: rotateY(360deg); }
+.service-icon i { font-size: 2rem; color: var(--white); }
+.service-card h3 { font-family: var(--font-heading); font-size: 1.4rem; color: var(--primary-color); margin-bottom: 15px; }
+.service-card p { color: var(--grey-dark); line-height: 1.6; }
